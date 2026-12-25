@@ -1,0 +1,5 @@
+source,split_weak,text_rows,dam,dam_end,chol_dam,chol_dam_end,triple,triple_end,repeated_end_triples,same_4_3
+ZL,True,4130,84,54,3,2,2,2,5,1
+ZL,False,4130,71,46,1,1,1,1,3,0
+TT,True,4118,93,60,5,4,2,2,5,NA
+TT,False,4118,93,60,5,4,2,2,5,NA
