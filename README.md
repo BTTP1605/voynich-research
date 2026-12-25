@@ -1,8 +1,12 @@
 # BTTP Voynich research notes
 
-[公開検索ツール](https://bttp.info/app/voynich-analysis/) · [今回の照合](P85-P200.md) · [集計](data/summary.csv)
+[公開検索ツール](https://bttp.info/app/voynich-analysis/) · [P85・P200の照合](P85-P200.md) · [集計](data/summary.csv)
 
 目的は、挿絵と周囲の文字から、別のページでも予測できる語義を１つ見つけること。EVAは字形を検索するための転写で、発音は未確定。これまでに確定した訳語はない。
+
+## [f93v の赤い丸と語の区切り / New measurements](f93v/README.md)
+
+赤い丸の中心24点、語間18か所、cheo の全用例と oky・oty の同一行での出現を公開。 [測定値](f93v/rounds.csv) · [再集計コード](f93v/verify.py)
 
 ## 調査の経過
 
