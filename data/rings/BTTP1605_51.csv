@@ -1,0 +1,52 @@
+card,quality,shoulder,hand,mark,vertices,contact,breaks,crossings,notes
+1,partial,NA,NA,"151,146","123,116 134,128 141,137",uncertain,NA,NA,Dark streak may be outline
+2,partial,"108,64","135,120","137,140",NA,uncertain,NA,NA,Body indistinct. Fingers ambiguous
+3,partial,"95,73",NA,"152,63","76,59 87,59 108,51 117,49",near rim,NA,uncertain,Rim obscures hand. Right endpoint blends with rays
+4,partial,"110,126","124,90","124,46","123,59 125,71 127,81",uncertain,uncertain,NA,Faint segment below ray
+5,partial,NA,NA,"57,107",NA,NA,NA,NA,Mask cuts across lower figure. Spokes only partly separable
+6,partial,"113,79","85,106","61,118",NA,uncertain,NA,NA,Faint hand near ray
+7,partial,"113,78","127,122","139,149",NA,uncertain,NA,NA,Fingers run into rays
+8,partial,"100,126",NA,"139,67","120,60 106,65 94,75 81,79",near rim,NA,uncertain,Line ends at rim or arm. Hand obscured
+9,partial,"113,93",NA,"133,131","100,137 109,135 119,137",uncertain,uncertain,NA,Short stroke near ray. Hand concealed by rim
+10,moderate,"102,115","87,129","58,75","51,87 50,103 65,117 72,125",near rim,NA,uncertain,Stroke meets rim by hand
+11,partial,"95,101",NA,"35,124","47,149 58,151 67,149 80,134 89,126",near rim,NA,uncertain,Curve joins rim. Hand obscured
+12,partial,"108,120",NA,"137,59","77,98 88,80 101,58 108,53 119,56",near rim,NA,uncertain,Stroke ends above rim. Hand obscured
+13,partial,"99,113",NA,"147,66","74,70 88,68 99,63 110,55 117,51 130,55",near rim,NA,NA,Arc approaches rim. Hand not distinct
+14,partial,"115,75","87,115","76,126",NA,possible overlap,NA,uncertain,Hand and rays overlap near mask
+15,moderate,"106,121","73,117","74,57","64,67 57,76 58,87 69,101 71,109",uncertain,NA,NA,Curved line. Lower endpoint blends with outline
+16,partial,"105,120","71,87","51,56",NA,uncertain,NA,NA,Thin outlines fade toward hand. Mark clipped
+17,partial,"128,67","120,121","110,149",NA,uncertain,NA,NA,Faint overlapping strokes. Partial body
+18,moderate,"81,101","47,106","75,58","57,67 46,78 44,89 49,99",uncertain,NA,NA,End near rim uncertain
+19,moderate,"98,113","46,133","104,39","83,55 75,74 65,101 52,122",uncertain,NA,NA,Curved stroke approaches hand at rim. Upper end may be ray
+20,partial,"127,99","96,119","92,44","98,69 103,85",uncertain,uncertain,NA,Faint stroke with uncertain ends
+21,partial,"92,151",NA,"108,67",NA,NA,masked,NA,Arm outline approaches rays. Mask left
+22,partial,"110,76","148,103","176,104",NA,uncertain,NA,NA,Fine line inseparable from arm contour
+23,partial,"79,90","105,115","130,123",NA,uncertain,masked,NA,Mask above. Possible finger overlap
+24,partial,"130,116","83,115","47,81",NA,uncertain,NA,NA,Faint. Mask beneath mark
+25,moderate,"103,61","121,118","142,134",NA,possible overlap,NA,uncertain,Finger and ray overlap near hand
+26,partial,"126,93","89,107","61,79",NA,uncertain,NA,NA,Indistinct fingers against rays
+27,poor,NA,NA,NA,NA,NA,NA,NA,Faded contours under grid
+28,partial,"92,77","126,95","148,115",NA,possible overlap,NA,uncertain,Indistinct overlapping rays
+29,partial,"114,79","125,136","61,83","63,106 67,114 76,123 101,128",near rim,NA,uncertain,Curves toward rim. Hand estimate at rim uncertain
+30,partial,"124,118","90,109","67,81",NA,uncertain,NA,NA,Lower edge masked. Ray and finger ambiguous
+31,poor,"119,89",NA,NA,NA,NA,NA,NA,Partial figure below curved rim
+32,moderate,"119,89","153,100","163,123",NA,possible gap,NA,NA,Fingertip near ray
+33,partial,"111,97","147,93","163,104",NA,uncertain,NA,NA,Hand and ray hard to separate
+34,moderate,"123,139","60,149","45,127",NA,uncertain,NA,uncertain,Rim and rays near fingers
+35,partial,"96,124","67,95","121,65","53,73 65,71 75,62 86,51 95,49 109,53",near rim,NA,uncertain,Arc meets rim above hand
+36,partial,"94,103","88,143","67,151",NA,possible overlap,masked,NA,Mask clips mark. Hand near ray
+37,partial,"125,109","61,115","49,122",NA,possible overlap,masked,uncertain,Mask near mark. Overlapping strokes
+38,moderate,"102,115","57,119","79,65","69,71 61,79 55,99 54,110",uncertain,NA,NA,Curved stroke near rim
+39,partial,NA,NA,"59,155",NA,NA,NA,NA,Very faint contours and partial mask
+40,poor,"93,108",NA,NA,NA,NA,NA,NA,Low contrast. Arm extends to crop
+41,moderate,"127,109","91,105","54,63",NA,uncertain,NA,NA,Fingers and rays merge
+42,partial,"113,122",NA,"39,121","55,113 67,109 79,111",uncertain,uncertain,NA,Small curved segment fades at grid
+43,partial,"103,79","131,139","128,161",NA,uncertain,NA,NA,Faint endpoint. Mask above
+44,moderate,"107,102","69,91","40,58",NA,uncertain,NA,NA,Faint outline merges with rays
+45,partial,"109,120","85,97","90,55",NA,uncertain,NA,NA,Several strokes merge above hand
+46,partial,"89,59","109,108","130,134",NA,uncertain,NA,NA,Faint stroke enters mark
+47,partial,"153,97","81,121","50,88",NA,uncertain,NA,NA,Faint arm and rays
+48,partial,"84,80",NA,"142,128",NA,NA,masked,NA,Mask interrupts arm region
+49,partial,"98,87","106,139","94,161",NA,uncertain,NA,NA,Hand uncertain near upward ray
+50,poor,NA,NA,NA,NA,NA,NA,NA,Faint partial body. No reliable target
+51,moderate,"99,82","83,123","63,142",NA,possible overlap,NA,uncertain,Fingers meet or overlap rays
