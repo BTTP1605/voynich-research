@@ -1,0 +1,9 @@
+source,reading,gaps,L_tokens,L_with_ldlo,L_ending_dlo,Xldlo_also_Xy,Xdlo_also_Xy,exact_okchdy,exact_okaral
+ZL,0,split,1203,1,1,okchdldlo,,28,4
+ZL,0,join_weak,1153,1,1,okchdldlo,,28,6
+ZL,1,split,1203,1,1,okchdldlo,,25,4
+ZL,1,join_weak,1153,1,1,okchdldlo,,25,6
+TT,0,split,1046,1,1,okchdldlo,,21,5
+TT,0,join_weak,1046,1,1,okchdldlo,,21,5
+TT,1,split,1046,1,1,okchdldlo,,21,5
+TT,1,join_weak,1046,1,1,okchdldlo,,21,5

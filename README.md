@@ -4,6 +4,10 @@
 
 目的は、挿絵と周囲の文字から、別のページでも予測できる語義を１つ見つけること。EVAは字形を検索するための転写で、発音は未確定。これまでに確定した訳語はない。
 
+## [f78r の筒と ldlo ｜ Research checkpoint](f78r/README.md)
+
+2転写で一致するのは同じ1か所。語間を除いて初めて現れるもう1候補も原画像で検査した。数量・経路・状態の訳は保留し、新たな独立資料が得られるまで探索を休止。[調査の経過](f78r/history.md) · [全検索条件](f78r/summary.csv) · [再集計](f78r/audit.py)
+
 ## [f93v の赤い丸と語の区切り / New measurements](f93v/README.md)
 
 赤い丸の中心24点、語間18か所、cheo の全用例と oky・oty の同一行での出現を公開。 [測定値](f93v/rounds.csv) · [再集計コード](f93v/verify.py)
@@ -33,4 +37,4 @@ The first reading is used for alternatives. A weak gap (comma) is either split o
 
 [Alex Bouchard](https://github.com/alxbouchard/voynich-research) · [RemoteFox](https://voynich.rfox.eu/site/d/docs/FAKTA.html) · [Carlos](https://github.com/coforfe/voynich-decipherment-tests)
 
-[次回の検証手順](NEXT.md)
+[初期の検証計画](NEXT.md) · [休止時点の記録と再開条件](f78r/history.md)
